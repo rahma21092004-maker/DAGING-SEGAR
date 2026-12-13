@@ -1,0 +1,6 @@
+PASANG TOKO SEBAGAI TEMA WORDPRESS (tanpa hPanel)
+1. WP Admin > Tampilan > Tema > Tambah Baru > Unggah Tema > pilih zip > Pasang (jangan aktifkan dulu).
+2. Buka https://DOMAIN/wp-content/themes/toko-daging-segar/install.php?kunci=KUNCI_PASANG
+   Tabel dibuat otomatis di database WordPress. Isi 2 email berbeda, catat 2 sandi.
+3. HAPUS install.php (WP Admin tidak bisa hapus file; minta pemilik hosting, atau lihat catatan di chat).
+4. Aktifkan tema. Login admin: https://DOMAIN/#kelola (pakai PIN, diatur di config.php baris PIN_ADMIN)
